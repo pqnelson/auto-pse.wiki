@@ -6,6 +6,8 @@ Random articles or courses I should look at later
 
 # Climate Models
 
+Azimuth pages on [climate models](https://www.azimuthproject.org/azimuth/show/Climate+model) and [energy balance model](https://www.azimuthproject.org/azimuth/show/Energy+balance+model).
+
 - [Simple Climate Models](https://www.e-education.psu.edu/meteo469/node/137), Penn. State University
 - [Dynamics of the Atmosphere](https://ocw.mit.edu/courses/earth-atmospheric-and-planetary-sciences/12-810-dynamics-of-the-atmosphere-spring-2008/)
 
