@@ -21,5 +21,6 @@ Some things to consider implementing:
    - [ ] Use GSL for special functions? (Gamma, PolyGamma, Zeta, etc.)
    - [ ] Linear Algebra algorithms
 2. Physics
-   - [ ] Fetch latest definitions of universal constants
+   - [X] Fetch latest definitions of universal constants
+     + [ ] Automate this
    - [ ] Find source of celestial data
