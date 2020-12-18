@@ -9,3 +9,9 @@ Random articles or courses I should look at later
 - [Simple Climate Models](https://www.e-education.psu.edu/meteo469/node/137), Penn. State University
 - [Dynamics of the Atmosphere](https://ocw.mit.edu/courses/earth-atmospheric-and-planetary-sciences/12-810-dynamics-of-the-atmosphere-spring-2008/)
 
+## Books
+
+- Kendal McGuffie, Ann Henderson-Sellers, _A Climate Modelling Primer_
+- John Marshall and R. Alan Plumb, _Atmosphere, Ocean, and Climate Dynamics: an Introductory Text_
+- Luc Tartar, _An Introduction to Navier Stokes Equation and Oceanography_. Springer 2006
+- Thomas Tomkins Warner, _Numerical Weather and Climate Prediction_. CUP, 2010.
