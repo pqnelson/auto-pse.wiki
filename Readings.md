@@ -29,3 +29,9 @@ Azimuth pages on [climate models](https://www.azimuthproject.org/azimuth/show/Cl
 - R. Fateman and W. Kahan: Improving Exact Integrals From Symbolic Algebra Systems. [PDF](https://people.eecs.berkeley.edu/~fateman/papers/nform.pdf)
 - R. Fateman's slides [An incremental approach to building a to building a mathematical expert out of software](https://people.eecs.berkeley.edu/~fateman/papers/axiom.pdf)
 - Really, Fateman's [writings](https://people.eecs.berkeley.edu/~fateman/papers/) are fascinating
+
+# Math
+
+- Byakatonda Denis "An Overview of Numerical and Analytical Methods for solving Ordinary Differential Equations". [arXiv:2012.07558](https://arxiv.org/abs/2012.07558)
+- V. N. Krishnachandran, "Differential Equations: A Historical Refresher". [arXiv:2012.06938](https://arxiv.org/abs/2012.06938)
+- Nicholas Krämer, Philipp Hennig, "Stable Implementation of Probabilistic ODE Solvers". [arXiv:2012.10106](https://arxiv.org/abs/2012.10106)
