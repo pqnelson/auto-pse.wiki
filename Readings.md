@@ -17,3 +17,7 @@ Azimuth pages on [climate models](https://www.azimuthproject.org/azimuth/show/Cl
 - John Marshall and R. Alan Plumb, _Atmosphere, Ocean, and Climate Dynamics: an Introductory Text_
 - Luc Tartar, _An Introduction to Navier Stokes Equation and Oceanography_. Springer 2006
 - Thomas Tomkins Warner, _Numerical Weather and Climate Prediction_. CUP, 2010.
+
+# Programming
+
+- John McCarthy, [Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I](https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.422.5235). This defines Lisp in terms of Lisp.
