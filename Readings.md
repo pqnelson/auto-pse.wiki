@@ -21,3 +21,11 @@ Azimuth pages on [climate models](https://www.azimuthproject.org/azimuth/show/Cl
 # Programming
 
 - John McCarthy, [Recursive Functions of Symbolic Expressions and Their Computation by Machine, Part I](https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.422.5235). This defines Lisp in terms of Lisp.
+- R. Fateman [A short note on short differentiation programs in lisp, and a comment on logarithmic differentiation](https://people.eecs.berkeley.edu/~fateman/papers/deriv.pdf)
+- Richard Fateman, [Rational Function Computing with Poles and Residues](https://people.eecs.berkeley.edu/~fateman/papers/poles.pdf).
+- Ted Einwohner and Richard Fateman: Searching Techniques for Integral Tables. [PS](https://people.eecs.berkeley.edu/~fateman/papers/integrate.ps)
+- Adam Dingle and Richard Fateman: Branch Cuts in Computer Algebra. [PS](https://people.eecs.berkeley.edu/~fateman/papers/ding.ps)
+- R. Fateman and Tak W. Yan: Computing with the Extended Rational Numbers (1994). [PS](https://people.eecs.berkeley.edu/~fateman/papers/extrat.ps)
+- R. Fateman and W. Kahan: Improving Exact Integrals From Symbolic Algebra Systems. [PDF](https://people.eecs.berkeley.edu/~fateman/papers/nform.pdf)
+- R. Fateman's slides [An incremental approach to building a to building a mathematical expert out of software](https://people.eecs.berkeley.edu/~fateman/papers/axiom.pdf)
+- Really, Fateman's [writings](https://people.eecs.berkeley.edu/~fateman/papers/) are fascinating
